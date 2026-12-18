@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "strict": true,
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "types": ["node", "vite/client"],
+    "lib": ["ES2024", "DOM", "DOM.Iterable"]
+  },
+  "include": ["client/src", "server/src", "vite.config.ts"]
+}
